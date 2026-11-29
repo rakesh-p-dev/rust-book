@@ -1,7 +1,7 @@
 [workspace]
 members = [
     "chapter04",
-    "chapter05", "chapter8", "error", "restaurant",
+    "chapter05", "chapter8", "error", "minigrep", "restaurant", "traits",
     # Add more chapters as you go
 ]
 resolver = "2"
